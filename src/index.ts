@@ -4,10 +4,10 @@ export {
   type StickyTetherOptions,
   type StickyTetherState,
   type StickyTetherStatus
-} from './core'
+} from './core.ts'
 export {
   StickyTether,
   type StickyTetherProps,
   useStickyTether,
   useTether
-} from './react'
+} from './react.tsx'
