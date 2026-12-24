@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react'
 
-import { createStickyTether, type StickyTetherOptions } from './core'
+import { createStickyTether, type StickyTetherOptions } from './core.ts'
 
 /**
  * React hook for bi-directional sticky scroll tethering with active-item viewport guard.
