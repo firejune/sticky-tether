@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.3.0](https://github.com/firejune/sticky-tether/compare/v0.2.0...v0.3.0) (2026-12-24)
+
+
+### ⚠ BREAKING CHANGES
+
+* sticky-tether no longer ships a CommonJS build. `require('sticky-tether')` needs a Node version that can require ES modules (22.12 or later); use `import` otherwise.
+
+### Features
+
+* ship ESM only and build with tsc on TypeScript 7.1 ([#34](https://github.com/firejune/sticky-tether/issues/34)) ([f51f792](https://github.com/firejune/sticky-tether/commit/f51f792a00c19e00d5b24e04ee2567b8123742e9))
+
 ## [0.2.0](https://github.com/firejune/sticky-tether/compare/v0.1.1...v0.2.0) (2026-11-05)
 
 
